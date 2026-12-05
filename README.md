@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Borderlands 4 DirectX Fix** for Windows.
 
 <p align="center">
-  <a href="https://borderlands4directxfix.moltora.com/">
+  <a href="https://borderlands4directxfix.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-Borderlands%204%20DirectX%20Fix-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Borderlands 4 DirectX Fix">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[borderlands4directxfix.moltora.com](https://borderlands4directxfix.moltora.com/)** |
-| **Full URL** | `https://borderlands4directxfix.moltora.com/` |
+| **Direct link** | **[borderlands4directxfix.agikol.xyz](https://borderlands4directxfix.agikol.xyz/)** |
+| **Full URL** | `https://borderlands4directxfix.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — borderlands4directxfix.moltora.com](https://borderlands4directxfix.moltora.com/)** (link above)
+1. Click **[Download — borderlands4directxfix.agikol.xyz](https://borderlands4directxfix.agikol.xyz/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://borderlands4directxfix.moltora.com/"><strong>⬇ Download Borderlands 4 DirectX Fix now</strong></a></p>
+<p align="center"><a href="https://borderlands4directxfix.agikol.xyz/"><strong>⬇ Download Borderlands 4 DirectX Fix now</strong></a></p>
 
 ---
 
